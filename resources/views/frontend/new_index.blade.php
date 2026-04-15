@@ -310,303 +310,303 @@
         }
 
         @media (max-width: 767px) {
-    .setp-forms-area {
-        background-image: url('/new/assets/img/mobile-common.jpg') !important;
-    }
-}
+            .setp-forms-area {
+                background-image: url('/new/assets/img/mobile-common.jpg') !important;
+            }
+        }
 
     </style>
 </head>
 
 <body>
 
-    {{-- ══ HERO: Desktop ══ --}}
-    <section class="d-none d-md-block">
-        <div class="d-flex align-items-start">
-            <img src="/new/assets/img/desk-1st.jpg" alt="মেরিল-প্রথম আলো পুরস্কার ২০২৫" class="img-fluid w-100">
-        </div>
-    </section>
+{{-- ══ HERO: Desktop ══ --}}
+<section class="d-none d-md-block">
+    <div class="d-flex align-items-start">
+        <img src="/new/assets/img/desk-1st.jpg" alt="মেরিল-প্রথম আলো পুরস্কার ২০২৫" class="img-fluid w-100">
+    </div>
+</section>
 
-    {{-- ══ HERO: Mobile ══ --}}
-    <section class="d-md-none">
-        <div class="d-flex align-items-start">
-            <img src="/new/assets/img/mobile.png" alt="মেরিল-প্রথম আলো পুরস্কার ২০২৫" class="img-fluid w-100">
-        </div>
-    </section>
+{{-- ══ HERO: Mobile ══ --}}
+<section class="d-md-none">
+    <div class="d-flex align-items-start">
+        <img src="/new/assets/img/mobile.png" alt="মেরিল-প্রথম আলো পুরস্কার ২০২৫" class="img-fluid w-100">
+    </div>
+</section>
 
-    {{-- ══ QUIZ + RULES SECTION ══ --}}
-    <section class="setp-forms-area with-common-bg with-common-bgsss"
-        style="background-image: url('/new/assets/img/desk-2nd.jpg');
+{{-- ══ QUIZ + RULES SECTION ══ --}}
+<section class="setp-forms-area with-common-bg with-common-bgsss"
+         style="background-image: url('/new/assets/img/desk-2nd.jpg');
                background-size: cover;
                background-repeat: no-repeat;
                background-attachment: scroll;
                position: relative;">
 
-        {{-- Mobile Logo --}}
-        <div class="mobile-logo-wrap">
-            <img src="/new/assets/img/meril-prothomalo-left-logo.png" alt="মেরিল-প্রথম আলো">
-        </div>
+    {{-- Mobile Logo --}}
+    <div class="mobile-logo-wrap">
+        <img src="/new/assets/img/meril-prothomalo-left-logo.png" alt="মেরিল-প্রথম আলো">
+    </div>
 
-        <div class="px-md-0 px-3">
-            <div class="setp-forms-wrapper quiz-margin-top">
-                <form id="quiz-form" action="/form-submit" method="post">
-                    @csrf
+    <div class="px-md-0 px-3">
+        <div class="setp-forms-wrapper quiz-margin-top">
+            <form id="quiz-form" action="/form-submit" method="post">
+                @csrf
 
-                    {{-- ════ STEP 1: Input + নিয়মাবলি + শুরু করুন ════ --}}
-                    <div class="setp-form form-1">
+                {{-- ════ STEP 1: Input + নিয়মাবলি + শুরু করুন ════ --}}
+                <div class="setp-form form-1">
 
-                        {{-- নাম ও মোবাইল নম্বর (side decorative lines like screenshot) --}}
-                        <div class="input-row-wrap">
-                            <div class="input-side-line"></div>
-                            <div class="input-col">
-                                <input type="text" class="form-control gold-input" placeholder="নাম"
-                                        id="name" name="name" required style="font-family: sans-serif">
-                                <div class="error-message" id="name-error">আপনার নাম লিখুন</div>
-                            </div>
-                            <div class="input-gap"></div>
-                            <div class="input-col">
-                                <input type="text" class="form-control gold-input" placeholder="মোবাইল নম্বর"
-                                       id="mobile" name="mobile" style="font-family: sans-serif"
-                                       pattern="01[3-9][0-9]{8}"
-                                       maxlength="11"
-                                       title="অনুগ্রহ করে সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (উদা: 017XXXXXXXX)"
-                                       required>
-                                <div class="error-message" id="mobile-error">সঠিক মোবাইল নম্বরটি লিখুন</div>
-                            </div>
-                            <div class="input-side-line right"></div>
+                    {{-- নাম ও মোবাইল নম্বর (side decorative lines like screenshot) --}}
+                    <div class="input-row-wrap">
+                        <div class="input-side-line"></div>
+                        <div class="input-col">
+                            <input type="text" class="form-control gold-input" placeholder="নাম"
+                                   id="name" name="name" required style="font-family: sans-serif">
+                            <div class="error-message" id="name-error">আপনার নাম লিখুন</div>
                         </div>
-
-                        {{-- নিয়মাবলি (plain text, no box — matches rulls.png) --}}
-                        <div class="rules-block">
-                            <p class="rules-heading">wbqgvewjt</p>
-                            <ol>
-                                <li>GKRb e¨w³ GKvwaKevi AskMªnY Ki‡Z cvi‡eb|</li>
-                                <li>Ask wb‡Z Aek¨B AskMªnYKvixi bvg I †gvevBj b¤^i cª`vb Ki‡Z n‡e| </li>
-                                <li>†gwij cª_g Av‡jv cyi¯‹vi 2025 Abyôv‡b AskMªn‡Yi Rb¨ Aek¨B me¸‡jv cª‡kœi 		mwVK DËi w`‡Z n‡e|</li>
-                                <li>cªwZ‡hvwMZvi wel‡q Av‡qvRK‡`i wm×všÍB P~ovšÍ e‡j MY¨ n‡e|</li>
-                                <li>¯‹qvi Uq‡jwUªR wjwg‡UW †h‡Kv‡bv mgq GB cªwZ‡hvwMZvi †h‡Kv‡bv wm×všÍ cwieZ©b, 			cwiea©b I evwZj Kivi AwaKvi msi¶Y K‡i|</li>
-                                <li>†Kvb cªKvi fyj Z_¨ cª`vb Ki‡j Zv evwZj e‡j MY¨ Kiv n‡e|</li>
-                                <li>Kg mg‡q mwVK DËi w`‡Z cvi‡j weRqx nIqvi m¤¢vebv †ewk _vK‡e|</li>
-                            </ol>
+                        <div class="input-gap"></div>
+                        <div class="input-col">
+                            <input type="text" class="form-control gold-input" placeholder="মোবাইল নম্বর"
+                                   id="mobile" name="mobile" style="font-family: sans-serif"
+                                   pattern="01[3-9][0-9]{8}"
+                                   maxlength="11"
+                                   title="অনুগ্রহ করে সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (উদা: 017XXXXXXXX)"
+                                   required>
+                            <div class="error-message" id="mobile-error">সঠিক মোবাইল নম্বরটি লিখুন</div>
                         </div>
-
-                        {{-- শুরু করুন --}}
-                        <div class="start-btn-wrap">
-                            <button type="button" onclick="startQuiz()" class="btn btn-primary-submit">
-                                শুরু করুন
-                            </button>
-                        </div>
-
+                        <div class="input-side-line right"></div>
                     </div>
-                    {{-- STEP 1 END --}}
 
-                    {{-- ════ STEP 2: প্রশ্নসমূহ ════ --}}
-                    <div class="setp-form form-2" style="display: none;">
+                    {{-- নিয়মাবলি (plain text, no box — matches rulls.png) --}}
+                    <div class="rules-block">
+                        <p class="rules-heading">wbqgvewjt</p>
+                        <ol>
+                            <li>GKRb e¨w³ GKvwaKevi AskMªnY Ki‡Z cvi‡eb|</li>
+                            <li>Ask wb‡Z Aek¨B AskMªnYKvixi bvg I †gvevBj b¤^i cª`vb Ki‡Z n‡e| </li>
+                            <li>†gwij cª_g Av‡jv cyi¯‹vi 2025 Abyôv‡b AskMªn‡Yi Rb¨ Aek¨B me¸‡jv cª‡kœi 		mwVK DËi w`‡Z n‡e|</li>
+                            <li>cªwZ‡hvwMZvi wel‡q Av‡qvRK‡`i wm×všÍB P~ovšÍ e‡j MY¨ n‡e|</li>
+                            <li>¯‹qvi Uq‡jwUªR wjwg‡UW †h‡Kv‡bv mgq GB cªwZ‡hvwMZvi †h‡Kv‡bv wm×všÍ cwieZ©b, 			cwiea©b I evwZj Kivi AwaKvi msi¶Y K‡i|</li>
+                            <li>†Kvb cªKvi fyj Z_¨ cª`vb Ki‡j Zv evwZj e‡j MY¨ Kiv n‡e|</li>
+                            <li>Kg mg‡q mwVK DËi w`‡Z cvi‡j weRqx nIqvi m¤¢vebv †ewk _vK‡e|</li>
+                        </ol>
+                    </div>
 
-                        <div id="timer" class="text-center mb-3" style="display:none;">
-                            সময় অতিবাহিত: <span id="elapsed">০</span> সেকেন্ড
-                        </div>
+                    {{-- শুরু করুন --}}
+                    <div class="start-btn-wrap">
+                        <button type="button" onclick="startQuiz()" class="btn btn-primary-submit">
+                            শুরু করুন
+                        </button>
+                    </div>
 
-                        @foreach ($selectedQuestions as $index => $item)
-                            <div class="cs-radio-box-wrap mb-4 question-item {{ $index > 0 ? 'd-none' : '' }}"
-                                 id="q_{{ $index }}">
+                </div>
+                {{-- STEP 1 END --}}
 
-                                {{-- Gold heading bar --}}
-                                <div class="cs-radio-heading text-center">{{ $item['question'] }}</div>
+                {{-- ════ STEP 2: প্রশ্নসমূহ ════ --}}
+                <div class="setp-form form-2" style="display: none;">
 
-                                {{-- Options with gold border wrap --}}
-                                <div class="cs-radio-wrap">
-                                    <div class="cs-radio-row">
-                                        @foreach ($item['options'] as $optionKey => $optionValue)
-                                            <div class="cs-radio-col">
-                                                <label class="cs-radio-label"
-                                                       for="{{ $item['id'] }}_{{ $optionKey }}">
-                                                    <input type="radio"
-                                                           name="{{ $item['id'] }}"
-                                                           id="{{ $item['id'] }}_{{ $optionKey }}"
-                                                           value="{{ $optionValue }}">
-                                                    <span class="cs-radio-text">
+                    <div id="timer" class="text-center mb-3" style="display:none;">
+                        সময় অতিবাহিত: <span id="elapsed">০</span> সেকেন্ড
+                    </div>
+
+                    @foreach ($selectedQuestions as $index => $item)
+                        <div class="cs-radio-box-wrap mb-4 question-item {{ $index > 0 ? 'd-none' : '' }}"
+                             id="q_{{ $index }}">
+
+                            {{-- Gold heading bar --}}
+                            <div class="cs-radio-heading text-center">{{ $item['question'] }}</div>
+
+                            {{-- Options with gold border wrap --}}
+                            <div class="cs-radio-wrap">
+                                <div class="cs-radio-row">
+                                    @foreach ($item['options'] as $optionKey => $optionValue)
+                                        <div class="cs-radio-col">
+                                            <label class="cs-radio-label"
+                                                   for="{{ $item['id'] }}_{{ $optionKey }}">
+                                                <input type="radio"
+                                                       name="{{ $item['id'] }}"
+                                                       id="{{ $item['id'] }}_{{ $optionKey }}"
+                                                       value="{{ $optionValue }}">
+                                                <span class="cs-radio-text">
                                                         {{ $optionKey }}) {{ $optionValue }}
                                                     </span>
-                                                </label>
-                                            </div>
-                                        @endforeach
-                                    </div>
-                                </div>
-
-                                <div class="question-error" id="error_{{ $index }}">
-                                    অনুগ্রহ করে একটি উত্তর নির্বাচন করুন।
+                                            </label>
+                                        </div>
+                                    @endforeach
                                 </div>
                             </div>
-                        @endforeach
 
-                        <input type="hidden" name="time_taken" id="time_taken" value="">
-
-                        <div class="row">
-                            <div class="col-12 text-center">
-                                <button type="button"
-                                        class="btn btn-primary-submit"
-                                        id="next-question">পরবর্তী</button>
-                                <button type="submit"
-                                        class="btn btn-primary-submit d-none"
-                                        id="submit-questions">সাবমিট</button>
+                            <div class="question-error" id="error_{{ $index }}">
+                                অনুগ্রহ করে একটি উত্তর নির্বাচন করুন।
                             </div>
                         </div>
+                    @endforeach
 
+                    <input type="hidden" name="time_taken" id="time_taken" value="">
+
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <button type="button"
+                                    class="btn btn-primary-submit"
+                                    id="next-question">পরবর্তী</button>
+                            <button type="submit"
+                                    class="btn btn-primary-submit d-none"
+                                    id="submit-questions">সাবমিট</button>
+                        </div>
                     </div>
-                    {{-- STEP 2 END --}}
 
-                </form>
-            </div>
+                </div>
+                {{-- STEP 2 END --}}
+
+            </form>
         </div>
-    </section>
+    </div>
+</section>
 
-    {{-- ══ JAVASCRIPT ══ --}}
-    <script>
-        // মোবাইল ইনপুট এবং এরর ডিভ সিলেক্ট করা
-        const mobileInput = document.getElementById('mobile');
-        const errorDiv = document.getElementById('mobile-error');
+{{-- ══ JAVASCRIPT ══ --}}
+<script>
+    // মোবাইল ইনপুট এবং এরর ডিভ সিলেক্ট করা
+    const mobileInput = document.getElementById('mobile');
+    const errorDiv = document.getElementById('mobile-error');
 
-        // ইনপুট টাইপ করার সময় রিয়েল-টাইম চেক
-        mobileInput.addEventListener('input', function (e) {
-            // শুধু সংখ্যা ছাড়া বাকি সব রিমুভ করবে
-            this.value = this.value.replace(/[^0-9]/g, '');
+    // ইনপুট টাইপ করার সময় রিয়েল-টাইম চেক
+    mobileInput.addEventListener('input', function (e) {
+        // শুধু সংখ্যা ছাড়া বাকি সব রিমুভ করবে
+        this.value = this.value.replace(/[^0-9]/g, '');
 
-            if (this.value.length === 11) {
-                if (/^01[3-9][0-9]{8}$/.test(this.value)) {
-                    errorDiv.classList.remove('show');
-                    errorDiv.style.display = 'none';
-                    this.setCustomValidity("");
-                } else {
-                    errorDiv.innerText = "সঠিক ফরম্যাটে নম্বর দিন (উদা: ০১৭...)";
-                    errorDiv.classList.add('show');
-                    errorDiv.style.display = 'block';
-                    this.setCustomValidity("Invalid");
+        if (this.value.length === 11) {
+            if (/^01[3-9][0-9]{8}$/.test(this.value)) {
+                errorDiv.classList.remove('show');
+                errorDiv.style.display = 'none';
+                this.setCustomValidity("");
+            } else {
+                errorDiv.innerText = "সঠিক ফরম্যাটে নম্বর দিন (উদা: ০১৭...)";
+                errorDiv.classList.add('show');
+                errorDiv.style.display = 'block';
+                this.setCustomValidity("Invalid");
+            }
+        }
+    });
+
+    let timer;
+    let startTime;
+
+    function startQuiz() {
+        const nameField = document.getElementById('name');
+        const mobileField = document.getElementById('mobile');
+
+        const name = nameField.value.trim();
+        const mobile = mobileField.value.trim();
+
+        const nameErr = document.getElementById('name-error');
+        const mobileErr = document.getElementById('mobile-error');
+
+        let isNameValid = false;
+        let isMobileValid = false;
+
+        // নাম ভ্যালিডেশন
+        if (!name) {
+            nameErr.innerText = "আপনার নাম লিখুন";
+            nameErr.classList.add('show');
+        } else {
+            nameErr.classList.remove('show');
+            isNameValid = true;
+        }
+
+        // মোবাইল ভ্যালিডেশন (স্টার্ট বাটনে ক্লিক করার সময়)
+        if (!mobile) {
+            mobileErr.innerText = "আপনার মোবাইল নম্বর লিখুন";
+            mobileErr.classList.add('show');
+            mobileErr.style.display = 'block';
+        } else if (!/^01[3-9][0-9]{8}$/.test(mobile)) {
+            mobileErr.innerText = "সঠিক ১১ ডিজিটের নম্বর দিন";
+            mobileErr.classList.add('show');
+            mobileErr.style.display = 'block';
+        } else {
+            mobileErr.classList.remove('show');
+            mobileErr.style.display = 'none';
+            isMobileValid = true;
+        }
+
+        // যদি সব ঠিক থাকে তবেই কুইজ শুরু হবে
+        if (isNameValid && isMobileValid) {
+            document.querySelector('.form-1').style.display = 'none';
+            document.querySelector('.form-2').style.display = 'block';
+            startTime = new Date();
+            timer = setInterval(updateTime, 1000);
+            document.querySelector('.form-2').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    }
+
+    function updateTime() {
+        if (!startTime) return;
+        const elapsed = Math.floor((new Date() - startTime) / 1000);
+        const el = document.getElementById('elapsed');
+        if (el) el.textContent = elapsed;
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        let currentQuestion = 0;
+        // Blade logic for Laravel
+        const totalQuestions = {{ count($selectedQuestions) }};
+        const questionIds    = @json(array_column($selectedQuestions, 'id'));
+
+        // 'পরবর্তী প্রশ্ন' বাটন হ্যান্ডলার
+        const nextBtn = document.getElementById('next-question');
+        if (nextBtn) {
+            nextBtn.addEventListener('click', function () {
+                const questionId = questionIds[currentQuestion];
+                const selectedOption = document.querySelector('input[name="' + questionId + '"]:checked');
+                const errEl = document.getElementById('error_' + currentQuestion);
+
+                if (!selectedOption) {
+                    if (errEl) errEl.classList.add('show');
+                    return;
                 }
-            }
-        });
+                if (errEl) errEl.classList.remove('show');
 
-        let timer;
-        let startTime;
+                // বর্তমান প্রশ্ন লুকানো
+                document.getElementById('q_' + currentQuestion).classList.add('d-none');
+                currentQuestion++;
 
-        function startQuiz() {
-            const nameField = document.getElementById('name');
-            const mobileField = document.getElementById('mobile');
+                // পরবর্তী প্রশ্ন দেখানো
+                if (currentQuestion < totalQuestions) {
+                    const nextEl = document.getElementById('q_' + currentQuestion);
+                    nextEl.classList.remove('d-none');
+                    nextEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
 
-            const name = nameField.value.trim();
-            const mobile = mobileField.value.trim();
-
-            const nameErr = document.getElementById('name-error');
-            const mobileErr = document.getElementById('mobile-error');
-
-            let isNameValid = false;
-            let isMobileValid = false;
-
-            // নাম ভ্যালিডেশন
-            if (!name) {
-                nameErr.innerText = "আপনার নাম লিখুন";
-                nameErr.classList.add('show');
-            } else {
-                nameErr.classList.remove('show');
-                isNameValid = true;
-            }
-
-            // মোবাইল ভ্যালিডেশন (স্টার্ট বাটনে ক্লিক করার সময়)
-            if (!mobile) {
-                mobileErr.innerText = "আপনার মোবাইল নম্বর লিখুন";
-                mobileErr.classList.add('show');
-                mobileErr.style.display = 'block';
-            } else if (!/^01[3-9][0-9]{8}$/.test(mobile)) {
-                mobileErr.innerText = "সঠিক ১১ ডিজিটের নম্বর দিন";
-                mobileErr.classList.add('show');
-                mobileErr.style.display = 'block';
-            } else {
-                mobileErr.classList.remove('show');
-                mobileErr.style.display = 'none';
-                isMobileValid = true;
-            }
-
-            // যদি সব ঠিক থাকে তবেই কুইজ শুরু হবে
-            if (isNameValid && isMobileValid) {
-                document.querySelector('.form-1').style.display = 'none';
-                document.querySelector('.form-2').style.display = 'block';
-                startTime = new Date();
-                timer = setInterval(updateTime, 1000);
-                document.querySelector('.form-2').scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
+                // যদি শেষ প্রশ্নে পৌঁছায়
+                if (currentQuestion === totalQuestions - 1) {
+                    document.getElementById('next-question').classList.add('d-none');
+                    document.getElementById('submit-questions').classList.remove('d-none');
+                }
+            });
         }
 
-        function updateTime() {
-            if (!startTime) return;
-            const elapsed = Math.floor((new Date() - startTime) / 1000);
-            const el = document.getElementById('elapsed');
-            if (el) el.textContent = elapsed;
-        }
+        // ফর্ম সাবমিট হ্যান্ডলার
+        const quizForm = document.getElementById('quiz-form');
+        if (quizForm) {
+            quizForm.addEventListener('submit', function (event) {
+                const questionId = questionIds[currentQuestion];
+                const selectedOption = document.querySelector('input[name="' + questionId + '"]:checked');
+                const errEl = document.getElementById('error_' + currentQuestion);
 
-        document.addEventListener('DOMContentLoaded', function () {
-            let currentQuestion = 0;
-            // Blade logic for Laravel
-            const totalQuestions = {{ count($selectedQuestions) }};
-            const questionIds    = @json(array_column($selectedQuestions, 'id'));
-
-            // 'পরবর্তী প্রশ্ন' বাটন হ্যান্ডলার
-            const nextBtn = document.getElementById('next-question');
-            if (nextBtn) {
-                nextBtn.addEventListener('click', function () {
-                    const questionId = questionIds[currentQuestion];
-                    const selectedOption = document.querySelector('input[name="' + questionId + '"]:checked');
-                    const errEl = document.getElementById('error_' + currentQuestion);
-
-                    if (!selectedOption) {
-                        if (errEl) errEl.classList.add('show');
-                        return;
-                    }
+                if (!selectedOption) {
+                    if (errEl) errEl.classList.add('show');
+                    event.preventDefault();
+                } else {
                     if (errEl) errEl.classList.remove('show');
+                    // সময় ক্যালকুলেশন
+                    const totalTimeTaken = Math.floor((new Date() - startTime) / 1000);
+                    const timeTakenInput = document.getElementById('time_taken');
+                    if (timeTakenInput) timeTakenInput.value = totalTimeTaken;
+                    clearInterval(timer);
+                }
+            });
+        }
+    });
+</script>
 
-                    // বর্তমান প্রশ্ন লুকানো
-                    document.getElementById('q_' + currentQuestion).classList.add('d-none');
-                    currentQuestion++;
-
-                    // পরবর্তী প্রশ্ন দেখানো
-                    if (currentQuestion < totalQuestions) {
-                        const nextEl = document.getElementById('q_' + currentQuestion);
-                        nextEl.classList.remove('d-none');
-                        nextEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
-
-                    // যদি শেষ প্রশ্নে পৌঁছায়
-                    if (currentQuestion === totalQuestions - 1) {
-                        document.getElementById('next-question').classList.add('d-none');
-                        document.getElementById('submit-questions').classList.remove('d-none');
-                    }
-                });
-            }
-
-            // ফর্ম সাবমিট হ্যান্ডলার
-            const quizForm = document.getElementById('quiz-form');
-            if (quizForm) {
-                quizForm.addEventListener('submit', function (event) {
-                    const questionId = questionIds[currentQuestion];
-                    const selectedOption = document.querySelector('input[name="' + questionId + '"]:checked');
-                    const errEl = document.getElementById('error_' + currentQuestion);
-
-                    if (!selectedOption) {
-                        if (errEl) errEl.classList.add('show');
-                        event.preventDefault();
-                    } else {
-                        if (errEl) errEl.classList.remove('show');
-                        // সময় ক্যালকুলেশন
-                        const totalTimeTaken = Math.floor((new Date() - startTime) / 1000);
-                        const timeTakenInput = document.getElementById('time_taken');
-                        if (timeTakenInput) timeTakenInput.value = totalTimeTaken;
-                        clearInterval(timer);
-                    }
-                });
-            }
-        });
-    </script>
-
-    <script src="/new/assets/js/bundle.js"></script>
+<script src="/new/assets/js/bundle.js"></script>
 </body>
 
 </html>

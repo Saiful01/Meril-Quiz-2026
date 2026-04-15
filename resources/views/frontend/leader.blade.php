@@ -29,6 +29,12 @@
 
 <style>
 
+    body {
+        font-family: 'HindSiliguri', 'Arial Unicode MS', 'SolaimanLipi', serif !important;
+        font-weight: bold;
+
+    }
+
 .with-common-bgs::after {
     background-image: none;
     background-position: 0 100%;

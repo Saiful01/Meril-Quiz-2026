@@ -189,7 +189,7 @@ class Controller extends BaseController
         $selectedQuestions = array_merge([$fixedQuestion], $randomQuestions);
 
 
-        return view('frontend.new_index', compact('title', 'description', 'pageUrl', 'image', 'selectedQuestions'));
+        return view('frontend.backup', compact('title', 'description', 'pageUrl', 'image', 'selectedQuestions'));
 
     }
 

@@ -10,6 +10,32 @@
     font-style: normal;
     font-display: swap;
 }
+/* Regular Font */
+@font-face {
+    font-family: 'HindSiliguri';
+    src: url("HindSiliguri-Regular.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Bold Font */
+@font-face {
+    font-family: 'HindSiliguri';
+    src: url("HindSiliguri-Bold.ttf") format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* SemiBold (ঐচ্ছিক) */
+@font-face {
+    font-family: 'HindSiliguri';
+    src: url("HindSiliguri-SemiBold.ttf") format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
 
 @font-face {
     font-family: 'SutonnyMJ';
@@ -82,5 +108,11 @@
     font-weight: 600;
     font-style: normal;
     font-display: swap;
+}
+@font-face {
+    font-family: 'LipiMollika';
+    src: url('Lipi Mollika Unicode.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
 }
 
